@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI calculator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>BMI Calculator</h2>
+        <label for="gender">Gender:</label>
+        <select id="gender">
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+        <label for="age">Age:</label>
+        <input type="number" placeholder="Enter your age" id="age">
+
+         <label for="height">Height:</label>
+        <input type="number" placeholder="Enter your height" id="height">
+
+         <label for="weight">Weight:</label>
+        <input type="number" placeholder="Enter your weight" id="weight">
+
+        <button onclick="calculateBMI()">Calculate BMI</button>
+
+        <div class="result" id="result"></div>
+    </div>
+</body>
+<script src="./main.js"></script>
+</html>

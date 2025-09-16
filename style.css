@@ -1,0 +1,58 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    background:bisque;
+    width: 320px;
+    padding: 25px;
+    border-radius: 10px;
+}
+h2{
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+input,select{
+   border-radius: 8px;
+   border: 1px solid black;
+   padding: 8px;
+   margin-top: 5px;
+   width: 100%;
+}
+label{
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+button{
+    display: block;
+    margin-top: 40px;
+    border: none;
+    padding: 10px;
+    background:burlywood;
+    border-radius: 8px;
+    font-size: 15px;
+    width: 50%;
+    font-weight:600;
+    margin-left: auto;
+    margin-right: auto;
+}
+button:hover{
+    background: bisque;
+}
+
+.result{
+    margin-top: 20px;
+    text-align: center;
+}
